@@ -1,0 +1,35 @@
+---
+title: 'Hytale Modding - Runeweave'
+description: 'A Hytale mod that adds new ability runes to the rune system: Combat Roll, Blink, Haste, and an Evasion support rune'
+tags: ['Java', 'Modding', 'Game Development', 'Hytale']
+link: 'https://github.com/Marcel-TO/HytaleModding-Runeweave'
+contributors: ['me']
+order: 4
+---
+
+Hytale already has a rune system. You slot runes into an ability bench, they cost stamina, they have cooldowns, and keywords decide which runes work together. That's most of what you need for new abilities, so I built some on top of it.
+
+Runeweave adds four runes. Three of them move you: Combat Roll, Blink, and Haste. The fourth, Evasion, makes the first two better at what they're for. All of them plug into the vanilla system as it is. Runeweave doesn't touch a single vanilla rune, item, recipe, or mob.
+
+It needs Hytale server version 0.8.3 or later.
+
+Combat Roll is the obvious one. You roll in the direction you're moving, or forward if you're standing still, and for a short moment nothing can hurt you. Slot it as the first rune of a line at the ability bench, hold a weapon, and cast it with Ability2 or Ability3. It costs 3 stamina, has a 1.5-second cooldown, and only works on the ground.
+
+Blink is the same idea without the rolling. It teleports you up to 4 blocks in your movement direction and gives you the same short invulnerability. It stops before solid blocks, so you can't blink into a wall. You get a blue flash where you leave, another where you land, and a whoosh at the landing point. It costs the same as Combat Roll: 3 stamina and 1.5 seconds. If it fails, because you're in the air or there's no room, it costs nothing and starts no cooldown. That matters more than it sounds. A dodge that eats your stamina for doing nothing is worse than no dodge.
+
+Haste is different. It doesn't get you out of one hit. It makes you 30% faster for 5 seconds. It casts instantly with any weapon, on the ground or in the air. The camera kicks like a dash, speed streaks show up in first person, and wind swirls around your weapon, or around your body in third person, for as long as it lasts. Cast it again and the timer resets. It costs 4 stamina and has a 12-second cooldown.
+
+Evasion is the support rune. It makes the invulnerability of Combat Roll, Blink, or any other ability with the `Evasion` keyword last 1.5 times as long, from 0.35 to 0.525 seconds. The price is real, though. The ability costs 1.3 times as much stamina and its cooldown gets 1.6 times longer.
+
+The keywords decide which support runes fit where. Combat Roll and Blink carry `Evasion`, so Evasion fits them and vanilla Duration runes don't. Haste carries `Buff` and `Duration`, so the vanilla Duration runes make it last longer.
+
+## Crafting
+
+Every rune is crafted at a Goblin Lab Workbench, in the Goblin Lab Runes category. Each recipe takes 1 second and needs no recipe knowledge, but the bench needs the right augments.
+
+| Rune        | Icon                                                | Ingredients   | Required bench augments                      |
+|-------------|-----------------------------------------------------|---------------|----------------------------------------------|
+| Combat Roll | ![Combat Roll rune](./images/Rune_CombatRoll.png)   | 2 Rune Shards | `goblin_lab_power`                           |
+| Blink       | ![Blink rune](./images/Rune_Blink.png)              | 2 Rune Shards | `goblin_lab_power`                           |
+| Haste       | ![Haste rune](./images/Rune_Haste.png)              | 2 Rune Shards | `goblin_lab_power`                           |
+| Evasion     | ![Evasion rune](./images/Rune_Evasion_Up.png)       | 1 Rune Shard  | `goblin_lab_power` and `goblin_lab_recipe_c` |

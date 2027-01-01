@@ -1,0 +1,47 @@
+---
+title: 'Hytale Modding - Storage Portal'
+description: 'A Hytale mod that adds the Storage Portal, a block that shows the contents of every nearby container in one searchable window'
+tags: ['Java', 'Modding', 'Game Development', 'Hytale']
+link: 'https://github.com/Marcel-TO/HytaleModding-StoragePortal'
+contributors: ['me']
+order: 3
+---
+
+Where did you put the gold bars? If you play Hytale long enough, you end up asking that question a lot. The answer is always the same. They're in one of the chests. You just don't know which one.
+
+So you open them one at a time. It's a dumb way to spend an evening, and I got tired of it. Storage Portal is what I built instead.
+
+![Storage Portal](./images/StoragePortal.png)
+
+It's a single block. You place it in your storage room, open it, and it shows you everything in every container nearby, in one window. You can search by name or item ID, or filter by category. Click an item and a stack lands in your inventory. Click something in your inventory and it goes back into storage.
+
+![Storage Portal window next to the player inventory](./images/StoragePortalOpen.png)
+
+The important thing is that the portal doesn't store anything itself. I think this was the right call. A portal with its own inventory would just be one more chest to lose things in. This one reads the real containers and moves items in and out of them directly. Break the portal and nothing is lost, because nothing was ever in it.
+
+It looks at containers within 20 blocks, up to 64 of them, nearest first. That covers any storage room I've built, and probably yours.
+
+Sometimes you don't want a whole stack. Right-click an item and you can take one, half a stack, a full stack, or all but one. The same menu has a **Highlight** option. It marks every nearby container that holds the item for 10 seconds, which is useful when you want to know where something actually lives.
+
+![Right-click menu for an item](./images/StoragePortalRightClick.png)
+
+![Containers highlighted around the portal](./images/StoragePortalHighlight.png)
+
+The feature I use most is **Quick stack**. You come home from a trip with a full inventory and you don't want to sort it. Quick stack takes everything in your main inventory that already has a match in storage and puts it away. Chests that already hold the item fill first. Overflow goes to the closest container with room. Your hotbar is left alone, and so is anything storage has never seen. If nothing has space, the item stays with you.
+
+There's a small hint for this too. A green **+** on an item in your inventory or hotbar means some nearby container already holds a stackable match.
+
+## Crafting recipe
+
+Craft it at an Arcane bench, in the Arcane Misc category. It takes 5 seconds.
+
+- 20 Small Crude Chests
+- 50 Life Essence
+- 10 Gold Bars
+- 10 Rock (any rock resource)
+
+Storage Portal 1.0.3 requires Hytale server version 0.8.3 or later.
+
+## One warning
+
+The portal opens every container in range. It doesn't check claims or protection plugins. On a shared server, that means anyone who can reach your portal can reach your chests. Put it somewhere only you can get to.

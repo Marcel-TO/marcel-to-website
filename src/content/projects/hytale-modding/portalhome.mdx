@@ -1,29 +1,27 @@
 ---
 title: 'Hytale Modding - PortalHome'
-description: 'A mod for Hytale that introduces the Pocket Portal, a legendary mystical artifact that serves as your personal waypoint network in the world of Hytale'
+description: 'Two craftable Hytale portals for revisiting saved locations and travelling to the Goblin Lab'
 tags: ['Java', 'Modding', 'Game Development', 'Hytale']
 link: 'https://github.com/Marcel-TO/HytaleModding-PortalHome'
 contributors: ['me']
 order: 1
 ---
 
-PortalHome adds two craftable portals to Hytale: the Pocket Portal for saving and revisiting your own locations, and the Goblin Portal for travelling to and returning from the Goblin Lab.
+Say you find a cave you want to explore later. Save the entrance with the Pocket Portal and you can go straight back, even from another world. The Goblin Portal takes you to the Goblin Lab and brings you back to where you started.
+
+PortalHome 1.0.9 requires Hytale server version 0.8.3 or later.
 
 ## Pocket Portal
 
 ![Pocket Portal](./images/PocketPortal.png)
 
-Use the Pocket Portal to build a personal list of destinations.
-
-- Hold **Primary Interaction** for 2.5 seconds to open the teleport menu. Choose your world spawn or a saved location, or delete a saved location.
+- Hold **Primary Interaction** for 2.5 seconds to open the teleport menu. Pick a saved location to go there or delete it. You can also teleport to your personal respawn point if you have one in the current world.
 ![Teleport Interaction](./images/TeleportInteraction.png)
 
-- Hold **Secondary Interaction** for 2.5 seconds to open the save menu and name your current location.
-![Teleport Interaction](./images/SaveInteraction.png)
+- Hold **Secondary Interaction** for 2.5 seconds, then give your current spot a name. If you reuse a name, the new location replaces the old one.
+![Save Interaction](./images/SaveInteraction.png)
 
-- Saved locations include their world, so you can travel between worlds. The saved world must still exist on the server; the portal loads it if needed.
-
-The portal shows a HUD indicator while held. It has a maximum stack size of one and is kept on death.
+The Pocket Portal saves the world along with the location. That world still has to exist on the server, but the portal can load it when you need it.
 
 ### Pocket Portal recipe
 
@@ -39,12 +37,8 @@ Craft time: 3.5 seconds.
 
 ![Goblin Portal](./images/GoblinPortal.png)
 
-The Goblin Portal takes you to the Goblin Lab and gives you a way back to where you entered.
-
 - Hold **Primary Interaction** for 2.5 seconds to enter the Goblin Lab.
-- Hold **Secondary Interaction** for 2.5 seconds while in the Goblin Lab to return to your entry point.
-
-The portal shows its own HUD indicator while held. It has a maximum stack size of one and is kept on death.
+- Hold **Secondary Interaction** for 2.5 seconds while you're in the lab to return to the spot you left.
 
 ### Goblin Portal recipe
 
@@ -58,4 +52,6 @@ Craft time: 3.5 seconds.
 
 ## Using either portal
 
-Do not crouch while charging. Movement slows during the 2.5-second charge, and taking damage cancels the interaction. Each portal has a custom model, animation, and charging effect.
+Stand up before you start charging. You move more slowly while the portal charges, and taking damage cancels it.
+
+Each portal shows its own on-screen indicator while you hold it. The portals have different models and charging effects but share an animation. Neither stacks, and you keep them when you die.

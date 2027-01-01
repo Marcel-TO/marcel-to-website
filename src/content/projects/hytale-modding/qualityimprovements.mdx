@@ -1,15 +1,18 @@
 ---
 title: 'Hytale Modding - Hawks Quality Improvements'
-description: 'Hawks Quality Improvements is a Hytale Mod that adds quality of life improvements to the base game'
+description: 'A Hytale mod with two pairs of rocket boots, a rocket glider, and two repair kits'
 tags: ['Java', 'Modding', 'Game Development', 'Hytale']
 link: 'https://github.com/Marcel-TO/HytaleModding-HawksQualityImprovements'
 contributors: ['me']
 order: 2
 ---
 
-Hawks Quality Improvements is a Hytale asset-pack mod with four craftable items for the Goblin Lab and workbench: two
-rocket-boot variants, a rocket-powered glider, and a silver repair kit. The mod targets Hytale server version 0.7.4 and
-later.
+The Copper Repair Kit can take a damaged item from 20/100 durability to 70/100. If the item starts at 80/100,
+it stops at 100/100. Either way, you use one kit and keep the same maximum durability.
+
+It's one of five items in Hawks Quality Improvements, a Java plugin with an included asset pack. You can craft two
+pairs of rocket boots and a rocket glider at the Goblin Lab, and silver and copper repair kits at the workbench.
+The current release requires Hytale server version 0.8.3 or later.
 
 ## Items
 
@@ -19,12 +22,11 @@ later.
 | **Improved Rocket Boots** | ![Improved Rocket Boots](./images/Improved_Rocket_Boots.png) | Has the same configured armor stats as Hermes Boots and adds two extra jumps. The item also defines glider movement settings.                                               |
 | **Weird Rocket Glider**   | ![Weird Rocket Glider](./images/Weird_Rocket_Glider.png)     | A rare glider with a horizontal speed multiplier of 4, speed 10, and terminal velocity 2. Its climb rate and dive-to-energy conversion are set to 0.                        |
 | **Silver Repair Kit**     | ![Silver Repair Kit](./images/Silver_Repair_Kit.png)         | A rare repair kit whose repair interaction has its penalty set to 0.                                                                                                        |
-| **Copper Repair Kit**     | ![Copper Repair Kit](./images/Copper_Repair_Kit.png)         | Consumes one kit to add 50% of the selected item's current maximum durability, capped at full, without reducing maximum durability. Uses the native repair selection UI, with a copper toolbox, wooden tool grips, and rare quality. |
+| **Copper Repair Kit**     | ![Copper Repair Kit](./images/Copper_Repair_Kit.png)         | Pick a damaged, repairable item on Hytale's repair screen. The kit adds half the item's current maximum durability, up to that maximum. |
 
 ### Crafting recipes
 
-Recipes are defined in the item assets. Crafting times are set to one second and knowledge is not required for the
-Goblin Lab recipes.
+Each recipe takes one second. You don't need to learn the Goblin Lab recipes first.
 
 | Item                  | Ingredients                                                              | Crafting station and requirements                                                                        |
 |-----------------------|--------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------|
